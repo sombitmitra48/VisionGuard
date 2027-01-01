@@ -1,0 +1,16 @@
+category,normal_train,normal_test,defective_test,ground_truth_masks,total_images,ground_truth_exists
+bottle,209,20,63,63,292,True
+cable,224,58,92,92,374,True
+capsule,219,23,109,109,351,True
+carpet,280,28,89,89,397,True
+grid,264,21,57,57,342,True
+hazelnut,391,40,70,70,501,True
+leather,245,32,92,92,369,True
+metal_nut,220,22,93,93,335,True
+pill,267,26,141,141,434,True
+screw,320,41,119,119,480,True
+tile,230,33,84,84,347,True
+toothbrush,60,12,30,30,102,True
+transistor,213,60,40,40,313,True
+wood,247,19,60,60,326,True
+zipper,240,32,119,119,391,True

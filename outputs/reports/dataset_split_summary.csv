@@ -1,0 +1,7 @@
+split,class_name,label,image_count
+test,defective,1,186
+test,normal,0,618
+train,defective,1,880
+train,normal,0,2867
+val,defective,1,192
+val,normal,0,611
